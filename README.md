@@ -160,6 +160,7 @@ Checking the company's Tech stack through [Stackshare](https://stackshare.io/) m
 | Company | Description | Locations |
 | :------ | :---------- | :-------- |
 | [7egend](https://www.7egend.cr/) [:rocket:](https://jobs.7egend.cr/) | Digital Agency with a focus on Web, Mobile, and IoT. | `Lisboa` `Porto` |
+| [Alongside](https://www.alongside.team/) [:rocket:](https://www.alongside.team/careers) | Custom software, finance automation, AI and team augmentation. | `Porto` `Remote` |
 | [Bliss Applications](https://www.blissapplications.com/) [:rocket:](https://www.blissapplications.com/careers) | UX/UI & software-driven company. | `Lisboa` `Porto` |
 | [Buzzvel](https://buzzvel.com/) [:rocket:](https://buzzvel.com/careers) | Creative tech studio building web and mobile products with Laravel. | `Lisboa` `Remote` |
 | [Coletiv](https://www.coletiv.com) [:rocket:](https://coletiv.com/#jobs) | Mobile and backend development. | `Porto` |
